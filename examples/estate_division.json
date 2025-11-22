@@ -1,0 +1,68 @@
+{
+  "config": {
+    "preference_mode": "points",
+    "total_points_budget": 100,
+    "allow_cash_compensation": true,
+    "cash_source": "existing_assets",
+    "fairness_priority": ["proportional", "envy_free", "utilitarian"],
+    "tie_breaking": "minimize_cash_transfers"
+  },
+  "parties": [
+    {
+      "id": "heir1",
+      "name": "Sarah (Eldest)",
+      "preferences": {
+        "estate": 40,
+        "business": 35,
+        "art": 15,
+        "bonds": 10
+      }
+    },
+    {
+      "id": "heir2",
+      "name": "Michael (Middle)",
+      "preferences": {
+        "estate": 25,
+        "business": 50,
+        "art": 10,
+        "bonds": 15
+      }
+    },
+    {
+      "id": "heir3",
+      "name": "Emily (Youngest)",
+      "preferences": {
+        "estate": 30,
+        "business": 10,
+        "art": 50,
+        "bonds": 10
+      }
+    }
+  ],
+  "assets": [
+    {
+      "id": "estate",
+      "name": "Family Estate",
+      "economic_value": 800000,
+      "divisible": false
+    },
+    {
+      "id": "business",
+      "name": "Family Business Shares",
+      "economic_value": 500000,
+      "divisible": true
+    },
+    {
+      "id": "art",
+      "name": "Art Collection",
+      "economic_value": 200000,
+      "divisible": false
+    },
+    {
+      "id": "bonds",
+      "name": "Government Bonds",
+      "economic_value": 300000,
+      "divisible": true
+    }
+  ]
+}

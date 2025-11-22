@@ -1,0 +1,49 @@
+{
+  "config": {
+    "preference_mode": "stars",
+    "allow_cash_compensation": true,
+    "cash_source": "external",
+    "fairness_priority": ["envy_free", "proportional", "utilitarian"],
+    "tie_breaking": "minimize_cash_transfers"
+  },
+  "parties": [
+    {
+      "id": "P1",
+      "name": "Alice",
+      "preferences": {
+        "house": 5,
+        "car": 3,
+        "savings": 4
+      }
+    },
+    {
+      "id": "P2",
+      "name": "Bob",
+      "preferences": {
+        "house": 2,
+        "car": 5,
+        "savings": 4
+      }
+    }
+  ],
+  "assets": [
+    {
+      "id": "house",
+      "name": "Family Home",
+      "economic_value": 400000,
+      "divisible": false
+    },
+    {
+      "id": "car",
+      "name": "Vehicle",
+      "economic_value": 30000,
+      "divisible": false
+    },
+    {
+      "id": "savings",
+      "name": "Joint Savings",
+      "economic_value": 100000,
+      "divisible": true
+    }
+  ]
+}
